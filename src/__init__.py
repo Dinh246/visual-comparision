@@ -1,0 +1,1 @@
+"""src — visual comparison package."""

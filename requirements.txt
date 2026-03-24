@@ -1,0 +1,15 @@
+pixelmatch>=0.4.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Optional: needed for region detection (find_diff_regions) and
+# ECC / ORB image alignment (align="ecc" or align="orb").
+# Use the headless build to avoid heavy Qt/X11 GUI dependencies.
+opencv-python-headless>=4.8.0
+
+# Optional: needed for text content verification (verify_text=True).
+# Also requires the Tesseract binary:
+#   macOS:  brew install tesseract
+#   Linux:  apt install tesseract-ocr
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+pytesseract>=0.3.10
